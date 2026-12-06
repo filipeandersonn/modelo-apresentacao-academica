@@ -1,6 +1,6 @@
 # Modelo de apresentação acadêmica
 
-Modelo em PowerPoint (16:9) com 15 tipos de slide para apresentações de trabalho científico. Todo o conteúdo é de exemplo: textos, figuras e dados dos gráficos são fictícios.
+Modelo em PowerPoint (16:9) com 15 tipos de slide para apresentações de trabalho científico, com o logotipo do ITA (Instituto Tecnológico de Aeronáutica). Todo o conteúdo é de exemplo: textos, figuras e dados dos gráficos são fictícios.
 
 ![Visão geral dos 15 tipos de slide](previas/visao_geral.png)
 
@@ -8,7 +8,7 @@ Modelo em PowerPoint (16:9) com 15 tipos de slide para apresentações de trabal
 
 1. Abra `Modelo_Apresentacao.pptx`.
 2. Para cada slide novo, duplique o tipo mais parecido (botão direito na miniatura → Duplicar slide) e troque os textos.
-3. Troque o quadro "LOGO" pelo logotipo da instituição, no mesmo tamanho e na mesma posição, em todos os slides.
+3. Para outra instituição, troque o logotipo no canto superior direito (botão direito → Alterar imagem), em todos os slides.
 4. Figuras: selecione o quadro "Figura" e use Alterar imagem, para manter posição e tamanho.
 5. Gráficos nativos: botão direito → Editar dados.
 6. Equações: são equações nativas do PowerPoint, editáveis com duplo clique (Inserir → Equação para criar novas).
@@ -46,7 +46,7 @@ As notas de cada slide explicam o tipo de slide.
 - rótulo da seção no alto, em maiúsculas;
 - título;
 - linha horizontal;
-- logo no canto superior direito;
+- logotipo no canto superior direito;
 - rodapé "Projeto | Disciplina | Seção" e número da página.
 
 | Elemento | Tamanho | Cor |
