@@ -1,8 +1,8 @@
 # Modelo de apresentação acadêmica
 
-Modelo em PowerPoint (16:9) com 15 tipos de slide para apresentações de trabalho científico, com o logotipo do ITA (Instituto Tecnológico de Aeronáutica). Todo o conteúdo é de exemplo: textos, figuras e dados dos gráficos são fictícios.
+Modelo em PowerPoint (16:9) com 5 slides para apresentações de trabalho científico, com o logotipo do ITA (Instituto Tecnológico de Aeronáutica). Todo o conteúdo é de exemplo: textos e figuras são fictícios.
 
-![Visão geral dos 15 tipos de slide](previas/visao_geral.png)
+![Visão geral dos 5 slides](previas/visao_geral.png)
 
 ## Como usar
 
@@ -10,31 +10,19 @@ Modelo em PowerPoint (16:9) com 15 tipos de slide para apresentações de trabal
 2. Para cada slide novo, duplique o tipo mais parecido (botão direito na miniatura → Duplicar slide) e troque os textos.
 3. Para outra instituição, troque o logotipo no canto superior direito (botão direito → Alterar imagem), em todos os slides.
 4. Figuras: selecione o quadro "Figura" e use Alterar imagem, para manter posição e tamanho.
-5. Gráficos nativos: botão direito → Editar dados.
-6. Equações: são equações nativas do PowerPoint, editáveis com duplo clique (Inserir → Equação para criar novas).
-7. Os números de página e o rodapé são texto fixo: depois de reordenar os slides, renumere pela posição.
+5. Os números de página e o rodapé são texto fixo: depois de reordenar os slides, renumere pela posição.
 
 As notas de cada slide explicam o tipo de slide.
 
-## Tipos de slide
+## Slides
 
 | Nº | Tipo | Uso |
 |---|---|---|
 | 01 | Capa | Projeto, título, subtítulo e autoria |
 | 02 | Agenda | Seções numeradas com descrição |
-| 03 | Linha do tempo em etapas | Etapas sequenciais com cartão e descrição |
-| 04 | Quatro cartões numerados | Métodos ou itens comparados, com frase-síntese |
-| 05 | Fluxograma em duas fases | Caixas, setas e chaves com nomes de funções |
-| 06 | Números de destaque e gráfico nativo | Três números, barras empilhadas e quadro lateral |
-| 07 | Duas tabelas | Tabelas lado a lado com linhas destacadas |
-| 08 | Equações e diagrama | Equações, legenda dos símbolos e fluxo |
-| 09 | Linhas com equação e descrição | Um método por linha |
-| 10 | Cinco gráficos de barras nativos | Comparação de métodos em várias medidas |
-| 11 | Figura e painel lateral | Gráfico em imagem com achados à direita |
-| 12 | Figura larga e duas sínteses | Gráfico largo com duas conclusões embaixo |
-| 13 | Duas colunas de texto | Conclusões, limitações, próximos passos |
-| 14 | Referências | Referências com título e linhas finas |
-| 15 | Slide de apoio | Material para perguntas; fica oculto, depois das referências |
+| 03 | Tabelas | Duas tabelas lado a lado, com linhas destacadas |
+| 04 | Figura | Figura à esquerda, achados à direita e frase-síntese |
+| 05 | Conclusões | Duas colunas de texto com subtítulos e divisor |
 
 ## Padrão visual
 
@@ -56,12 +44,9 @@ As notas de cada slide explicam o tipo de slide.
 | Subtítulo de bloco | 14 pt, negrito | `#2A78D6` |
 | Texto | 11 pt | `#14130F` |
 | Frase-síntese | 12 pt, negrito | `#14130F` |
-| Título de gráfico | 11 pt | — |
 | Texto secundário | — | `#55534E` |
 | Rodapé | 7,5 pt | `#55534E` |
 | Número da página | 9 pt, negrito | `#2A78D6` |
-
-Use um único tamanho de fonte dentro de cada fluxograma.
 
 **Fundo e linhas:**
 
@@ -70,24 +55,20 @@ Use um único tamanho de fonte dentro de cada fluxograma.
 | Fundo | `#F6F4EC` |
 | Linhas e divisores | `#CFCBC0` e `#DEDAD0` |
 | Caixas neutras | `#F4F1EA` e `#E4E1D8` |
-| Caixa azul clara | `#DCE6F3` |
-| Caixa creme | `#FFF8EA` |
-| Caixa verde clara | `#ECF6EF` |
+| Linhas destacadas da tabela | `#DCE6F3` |
 
-**Cores das séries.** A paleta é segura para daltonismo: evita vermelho × verde e roxo × azul.
+**Cores de destaque.** A paleta é segura para daltonismo: evita vermelho × verde e roxo × azul.
 
-| Série | Cor |
+| Uso | Cor |
 |---|---|
-| Série 1 | `#1F5FAE` (azul) |
-| Série 2 | `#D4A017` (dourado; texto em `#8C6A00`) |
-| Série 3 | `#13786A` (verde-azulado) |
-| Série 4 | `#8A3B12` (marrom) |
+| Destaque 1 | `#1F5FAE` (azul) |
+| Destaque 2 | `#D4A017` (dourado; texto em `#8A6A00`) |
+| Destaque 3 | `#14786A` (verde-azulado) |
+| Destaque 4 | `#8A3B12` (marrom) |
 
 ## Convenções
 
 - Cada método ou série mantém a mesma cor do começo ao fim da apresentação.
-- Sem emojis, ícones ou figuras decorativas: o visual vem de gráficos, tabelas e diagramas de fluxo.
-- Sem datas nos slides; a linha do tempo é só sequencial (datas vão nas notas).
+- Sem emojis, ícones ou figuras decorativas: o visual vem de gráficos, tabelas e diagramas.
+- Sem datas nos slides (datas vão nas notas).
 - Equações sempre nativas e editáveis; expoentes e índices em sobrescrito e subscrito reais.
-- Gráficos de barras ordenados do melhor (topo) para o pior.
-- Slides de apoio ficam ocultos depois das referências, com o rótulo "APOIO".
